@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nstage Playable Previews</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #36185e 0%, #160926 100%);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .wrap { max-width: 680px; width: 100%; text-align: center; }
+    h1 { margin: 0 0 8px; font-size: 28px; letter-spacing: 0.3px; }
+    p.sub { margin: 0 0 28px; color: #cbb6e8; font-size: 15px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+    a.card {
+      display: block;
+      text-decoration: none;
+      color: #fff;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1.5px solid rgba(255, 224, 130, 0.35);
+      border-radius: 18px;
+      padding: 24px 20px;
+      transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+    }
+    a.card:hover {
+      transform: translateY(-4px);
+      border-color: #ffd859;
+      background: rgba(255, 255, 255, 0.13);
+    }
+    .tag {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(255, 210, 76, 0.18);
+      color: #ffe282;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .title { font-size: 20px; font-weight: 800; margin: 0 0 6px; }
+    .desc { font-size: 13px; color: #d8c7f0; margin: 0 0 16px; }
+    .btn {
+      display: inline-block;
+      padding: 10px 22px;
+      border-radius: 999px;
+      background: linear-gradient(180deg, #7dff5e 0%, #24ad30 100%);
+      color: #0d3b13;
+      font-weight: 800;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Playable Ads Preview</h1>
+    <p class="sub">Select a playable build below to test live on desktop or mobile Safari</p>
+    <div class="grid">
+      <a class="card" href="./p1/">
+        <div class="tag">PLAYABLE P1</div>
+        <div class="title">Wonder Merge</div>
+        <div class="desc">Animal Rescue · Native HTML5 Playable</div>
+        <span class="btn">PLAY P1</span>
+      </a>
+      <a class="card" href="./p2/">
+        <div class="tag">PLAYABLE P2</div>
+        <div class="title">Candy Blast</div>
+        <div class="desc">Candy Escape · Native HTML5 Playable</div>
+        <span class="btn">PLAY P2</span>
+      </a>
+    </div>
+  </div>
+</body>
+</html>
